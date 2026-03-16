@@ -1,4 +1,5 @@
 # Recommendation system
+<img width="1135" height="910" alt="image" src="https://github.com/user-attachments/assets/4694c88b-1348-41dc-8cc5-15bbc9658107" />
 
 Collaborative filtering (SVD-style matrix factorization) on ratings to recommend items. Uses MovieLens 100k (auto-downloaded from GroupLens) or your own `data/ratings.csv`. Evaluation: RMSE, MAE, Hit@K, NDCG@K.
 
