@@ -2,6 +2,7 @@ data/*.csv
 !data/.gitkeep
 models/*.pkl
 !models/.gitkeep
+app/__pycache__/
 __pycache__/
 *.py[cod]
 .venv/
