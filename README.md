@@ -56,6 +56,20 @@ python src/recommend.py 1 10
 
 ---
 
+### How to run the Streamlit demo
+
+From the same project root:
+
+```bash
+cd 02_recomendacion
+streamlit run app/streamlit_app.py
+```
+
+- **By user id** tab: enter a user id and get a top-N list of recommended item ids + titles.  
+- **By movie title** tab: type (or pick) a movie title and see the most similar movies based on item factors.
+
+---
+
 ## Results
 
 - **reports/metrics_summary.txt** – RMSE, MAE, Hit@10, NDCG@10.
